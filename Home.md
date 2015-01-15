@@ -30,17 +30,17 @@
 
 * schemes
 
-* * show by space
+** show by space
 
-* * diagram (cf. object inspector)
+** diagram (cf. object inspector)
 
-* * scheme compiler ?
+** scheme compiler ?
 
 
 
 * data editor
 
-* * forms (again)
+** forms (again)
 
 
 
